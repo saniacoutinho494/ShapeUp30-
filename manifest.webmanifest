@@ -1,0 +1,17 @@
+{
+  "name": "ShapeUp 30 \u2013 Muscle Gain Tracker",
+  "short_name": "ShapeUp 30",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6fc",
+  "theme_color": "#6d5ce8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
